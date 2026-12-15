@@ -1,0 +1,8 @@
+{
+  "name": "SignGuard Perception Lab",
+  "description": "Interactive dual-head Convolutional Neural Network workbench for German traffic sign classification and synthetic occlusion detection in autonomous driving perception.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
